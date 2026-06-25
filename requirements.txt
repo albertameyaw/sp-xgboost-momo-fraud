@@ -1,0 +1,9 @@
+python>=3.10
+xgboost
+shap
+scikit-learn
+sdv
+optuna
+pandas
+numpy
+matplotlib
